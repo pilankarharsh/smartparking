@@ -1,0 +1,82 @@
+{
+  "active_tracks": 6,
+  "parking_events": 4,
+  "tracks": [
+    {
+      "track_id": 1,
+      "status": "parked",
+      "parking_slot": 2,
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 2,
+      "status": "parked",
+      "parking_slot": 1,
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 3,
+      "status": "parked",
+      "parking_slot": 4,
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 4,
+      "status": "parked",
+      "parking_slot": 3,
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 5,
+      "status": "stopped",
+      "parking_slot": null,
+      "entry_time": null,
+      "exit_time": null
+    },
+    {
+      "track_id": 6,
+      "status": "stopped",
+      "parking_slot": null,
+      "entry_time": null,
+      "exit_time": null
+    }
+  ],
+  "recent_events": [
+    {
+      "track_id": 2,
+      "event_type": "entry",
+      "parking_slot": 1,
+      "timestamp": "2026-04-20T16:14:40.226659",
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 1,
+      "event_type": "entry",
+      "parking_slot": 2,
+      "timestamp": "2026-04-20T16:14:40.226780",
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 4,
+      "event_type": "entry",
+      "parking_slot": 3,
+      "timestamp": "2026-04-20T16:14:40.227018",
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    },
+    {
+      "track_id": 3,
+      "event_type": "entry",
+      "parking_slot": 4,
+      "timestamp": "2026-04-20T16:14:40.227134",
+      "entry_time": "2026-04-20T16:14:40.222031",
+      "exit_time": null
+    }
+  ]
+}
